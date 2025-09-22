@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GreenBite - Workout</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo">🌱 GreenBite</div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="recipes.html">Recipes</a></li>
+                <li><a href="calculator.html">Calculator</a></li>
+                <li><a href="workout.html" class="active">Workout</a></li>
+                <li><a href="mindfulness.html">Mindfulness</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container">
+        <h1>Workout Generator</h1>
+
+        <div class="page-content">
+            <div class="content-image">
+                <img src="images/workout-img.png" alt="Workout" class="page-illustration">
+            </div>
+
+            <div class="card">
+                <form id="workout-form">
+                    <div class="form-group">
+                        <label for="bodypart">Target Body Part:</label>
+                        <select id="bodypart" required>
+                            <option value="">Select Body Part</option>
+                            <option value="arms">Arms</option>
+                            <option value="legs">Legs</option>
+                            <option value="full body">Full Body</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="equipment">Equipment:</label>
+                        <select id="equipment" required>
+                            <option value="">Select Equipment</option>
+                            <option value="none">No Equipment</option>
+                            <option value="dumbbells">Dumbbells</option>
+                        </select>
+                    </div>
+
+                    <button type="submit">Generate Workout</button>
+                </form>
+
+                <div id="workout-results" style="display:none;">
+                    <!-- Workout will be shown here -->
+                </div>
+
+                <div id="timer-section" style="display:none;">
+                    <h3>Exercise Timer</h3>
+                    <div id="timer" class="timer">30</div>
+                    <button id="start-timer" onclick="startTimer()">Start Timer</button>
+                    <button id="stop-timer" onclick="stopTimer()" style="display:none;">Stop Timer</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="workout.js"></script>
+</body>
+</html>

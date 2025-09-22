@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GreenBite - Mindfulness</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo">🌱 GreenBite</div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="recipes.html">Recipes</a></li>
+                <li><a href="calculator.html">Calculator</a></li>
+                <li><a href="workout.html">Workout</a></li>
+                <li><a href="mindfulness.html" class="active">Mindfulness</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container">
+        <h1>Mindfulness & Meditation</h1>
+
+        <div style="text-align: center; margin-bottom: 2rem;">
+            <img src="images/mindfulness-img.png" alt="Mindfulness" class="page-illustration">
+        </div>
+
+        <div class="mindfulness-grid">
+            <!-- Breathing Exercise -->
+            <div class="card">
+                <h3>Breathing Exercise</h3>
+                <div class="breathing-circle" id="breathing-circle">
+                    <span id="breathing-text">Breathe</span>
+                </div>
+                <button id="start-breathing" onclick="startBreathing()">Start</button>
+                <button id="stop-breathing" onclick="stopBreathing()" style="display:none;">Stop</button>
+            </div>
+
+            <!-- Meditation Timer -->
+            <div class="card">
+                <h3>Meditation Timer</h3>
+                <select id="timer-duration">
+                    <option value="5">5 minutes</option>
+                    <option value="10">10 minutes</option>
+                    <option value="15">15 minutes</option>
+                </select>
+                <div class="timer-display" id="timer-display">00:00</div>
+                <button id="start-timer" onclick="startMeditation()">Start</button>
+                <button id="stop-timer" onclick="stopMeditation()" style="display:none;">Stop</button>
+            </div>
+
+
+            <!-- Progress -->
+            <div class="card">
+                <h3>Your Progress</h3>
+                <p>Total Sessions: <span id="total-sessions">0</span></p>
+                <p>Minutes Meditated: <span id="total-minutes">0</span></p>
+                <button onclick="clearProgress()" style="background: #f59e0b; margin-top: 1rem;">Reset Progress</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="mindfulness.js"></script>
+</body>
+</html>

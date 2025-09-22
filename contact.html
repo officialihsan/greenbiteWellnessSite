@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GreenBite - Contact</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo">🌱 GreenBite</div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="recipes.html">Recipes</a></li>
+                <li><a href="calculator.html">Calculator</a></li>
+                <li><a href="workout.html">Workout</a></li>
+                <li><a href="mindfulness.html">Mindfulness</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container">
+        <h1>Contact & Feedback</h1>
+
+        <div class="contact-grid">
+            <!-- Contact Form -->
+            <div class="card">
+                <h3>📧 Send Message</h3>
+                <form id="contact-form">
+                    <div class="form-group">
+                        <label for="name">Name:</label>
+                        <input type="text" id="name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message:</label>
+                        <textarea id="message" rows="4" required></textarea>
+                    </div>
+
+                    <button type="submit">Send Message</button>
+                </form>
+                <div id="contact-message"></div>
+            </div>
+
+            <!-- FAQ -->
+            <div class="card">
+                <h3>❓ Frequently Asked Questions</h3>
+
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFAQ(1)">What is GreenBite?</button>
+                    <div class="faq-answer" id="faq1" style="display:none;">
+                        GreenBite is your complete wellness platform for healthy living. We provide tools for nutrition tracking, workout planning, and mindfulness practices.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFAQ(2)">How accurate is the calculator?</button>
+                    <div class="faq-answer" id="faq2" style="display:none;">
+                        Our calculator uses scientifically proven formulas (Mifflin-St Jeor Equation) for accurate BMR and TDEE calculations.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFAQ(3)">Can beginners use the workouts?</button>
+                    <div class="faq-answer" id="faq3" style="display:none;">
+                        Yes! Our workouts are suitable for all fitness levels. You can choose between no equipment or dumbbell exercises.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFAQ(4)">Is my data saved?</button>
+                    <div class="faq-answer" id="faq4" style="display:none;">
+                        Yes, your preferences and progress are saved locally in your browser using localStorage for your convenience.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="contact.js"></script>
+</body>
+</html>
